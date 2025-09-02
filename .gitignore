@@ -1,0 +1,15 @@
+# Build results
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS
+.DS_Store
